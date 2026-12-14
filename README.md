@@ -1,5 +1,7 @@
 # Waterm
 
+**English** | [简体中文](#简体中文)
+
 Waterm is an all-in-one workspace for iPhone and iPad, bringing a native browser, terminal, file tools, and an on-device Linux sandbox together in one tab bar.
 
 - Website: <https://waterm.app>
@@ -25,7 +27,9 @@ For a bug report, it helps to include:
 
 ---
 
-## 简介与反馈（简体中文）
+## 简体中文
+
+[English](#waterm) | **简体中文**
 
 Waterm 是一款面向 iPhone 和 iPad 的极客全能工作台，在同一排标签栏中集成原生浏览器、终端、文件工具与本地 Linux 沙盒。
 
