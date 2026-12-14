@@ -1,0 +1,65 @@
+name: Bug report / 问题反馈
+description: Report a bug or unexpected behavior in Waterm / 报告 Waterm 中的问题或异常表现
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public / Issue 是公开的。** Do not paste passwords, private keys, auth keys, or private host addresses. For private logs, purchase questions, or security reports, email `support@waterm.app` instead. / 请勿粘贴密码、私钥、认证密钥或不想公开的主机地址；涉及私密日志、购买问题或安全漏洞请发邮件至 `support@waterm.app`。
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / 涉及模块
+      options:
+        - Browser / 浏览器
+        - Terminal & Remote Connections / 终端与远端连接
+        - Files & Previews / 文件与预览
+        - Local Linux Sandbox / 本地 Linux 沙盒
+        - Notifications & Sync / 通知与同步
+        - UI, Layout & Accessibility / 界面、布局与辅助功能
+        - Other / 其他
+    validations:
+      required: true
+
+  - type: input
+    id: waterm_version
+    attributes:
+      label: Waterm version / Waterm 版本
+      description: Check Settings › About Waterm (设置 › 关于 Waterm).
+      placeholder: e.g. 1.0 (305)
+    validations:
+      required: true
+
+  - type: input
+    id: device_os
+    attributes:
+      label: Device & OS version / 设备型号与系统版本
+      placeholder: e.g. iPhone 16 Pro, iOS 18.4
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / 问题描述
+      description: Steps to reproduce, what you expected, and what happened instead. / 请描述操作步骤、预期结果与实际表现。
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context / 补充上下文
+      description: Public page URL & relevant settings, server OS or remote tool version, redacted diagnostic details (from "Copy Diagnostic Details"), or sandbox commands. / 公开网址及相关设置、服务端系统或远端工具版本、脱敏后的诊断详情，或沙盒命令。
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Privacy check / 隐私确认
+      options:
+        - label: I have removed passwords, private keys, auth keys, and private host addresses. / 我已移除密码、私钥、认证密钥及不想公开的主机地址。
+          required: true

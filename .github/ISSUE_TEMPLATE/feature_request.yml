@@ -1,0 +1,35 @@
+name: Feature request / 功能建议
+description: Suggest an improvement or new capability for Waterm / 提交功能建议或体验改进
+labels:
+  - enhancement
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / 涉及模块
+      options:
+        - Browser / 浏览器
+        - Terminal & Remote Connections / 终端与远端连接
+        - Files & Previews / 文件与预览
+        - Local Linux Sandbox / 本地 Linux 沙盒
+        - Notifications & Sync / 通知与同步
+        - UI, Layout & Accessibility / 界面、布局与辅助功能
+        - Other / 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use case / 使用场景
+      description: What workflow or problem are you trying to solve? / 你希望解决什么问题，或在什么场景下使用？
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior / 期望表现
+      description: How would you expect this to work? / 你期待它以什么方式工作？
+    validations:
+      required: false
